@@ -1,0 +1,565 @@
+{
+  "name": "Lithuania",
+  "slug": "lithuania",
+  "iso2": "LT",
+  "accent": "#FDB913",
+  "capital": "Vilnius",
+  "officialName": "Republic of Lithuania",
+  "tagline": "Vilnius ministry desks for the Compulsory Health Insurance Fund and Sodra",
+  "population": "≈2.9 million",
+  "departmentsOnline": 8,
+  "languages": [
+    "Lithuanian"
+  ],
+  "heroVariant": "split",
+  "valueProps": [
+    "Compulsory Health Insurance steps written for the Ministry of Health",
+    "Sodra benefits pointed at Social Security and Labour",
+    "Municipality and eldership routing for Vilnius, Kaunas, and Klaipėda"
+  ],
+  "priorityServices": [
+    "health",
+    "education-science-sports",
+    "social-security-labour",
+    "finance",
+    "interior",
+    "transport-communications"
+  ],
+  "nationalFocus": "Putting Compulsory Health Insurance, Sodra, and school files on the Vilnius ministry that owns them.",
+  "geo": {
+    "levels": [
+      "County",
+      "Municipality",
+      "Eldership"
+    ],
+    "regions": [
+      {
+        "name": "Vilnius",
+        "districts": [
+          {
+            "name": "Vilnius City",
+            "areas": [
+              "Senamiestis",
+              "Naujamiestis",
+              "Antakalnis"
+            ]
+          },
+          {
+            "name": "Vilnius District",
+            "areas": [
+              "Nemenčinė",
+              "Avižieniai",
+              "Riešė"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Kaunas",
+        "districts": [
+          {
+            "name": "Kaunas City",
+            "areas": [
+              "Centras",
+              "Žaliakalnis",
+              "Šilainiai"
+            ]
+          },
+          {
+            "name": "Kaunas District",
+            "areas": [
+              "Garliava",
+              "Domeikava",
+              "Akademija"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Klaipėda",
+        "districts": [
+          {
+            "name": "Klaipėda City",
+            "areas": [
+              "Senamiestis",
+              "Melnragė",
+              "Smiltynė"
+            ]
+          },
+          {
+            "name": "Palanga",
+            "areas": [
+              "Palanga",
+              "Šventoji",
+              "Nemirseta"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Šiauliai",
+        "districts": [
+          {
+            "name": "Šiauliai City",
+            "areas": [
+              "Centras",
+              "Ginkūnai",
+              "Lieporiai"
+            ]
+          },
+          {
+            "name": "Radviliškis",
+            "areas": [
+              "Radviliškis",
+              "Šeduva",
+              "Baisogala"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Panevėžys",
+        "districts": [
+          {
+            "name": "Panevėžys City",
+            "areas": [
+              "Centras",
+              "Kniaudiškiai",
+              "Rožynas"
+            ]
+          },
+          {
+            "name": "Biržai",
+            "areas": [
+              "Biržai",
+              "Vabalninkas",
+              "Pabiržė"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Alytus",
+        "districts": [
+          {
+            "name": "Alytus City",
+            "areas": [
+              "Centras",
+              "Putinai",
+              "Dainava"
+            ]
+          },
+          {
+            "name": "Druskininkai",
+            "areas": [
+              "Druskininkai",
+              "Viečiūnai",
+              "Leipalingis"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Semi-presidential republic. The president is head of state. The prime minister, appointed with Seimas consent, heads the government.",
+  "executive": "President Gitanas Nausėda is head of state. Prime Minister Mindaugas Sinkevičius leads the government. Verified 2 December 2026.",
+  "repoDescription": "Lithuania citizen desk for Prime Minister Mindaugas Sinkevičius's government, the Compulsory Health Insurance Fund, and Sodra in Vilnius.",
+  "sources": [
+    "https://lrv.lt/",
+    "https://en.wikipedia.org/wiki/Government_of_Lithuania"
+  ],
+  "ministries": [
+    {
+      "slug": "health",
+      "name": "Ministry of Health",
+      "icon": "Stethoscope",
+      "description": "The Ministry of Health sets policy for the Compulsory Health Insurance Fund and the public hospital network.",
+      "services": [
+        {
+          "name": "Compulsory health insurance status",
+          "description": "A resident checks whether compulsory health insurance contributions are in order Residents of Lithuania file this with Ministry of Health."
+        },
+        {
+          "name": "Family doctor enrollment",
+          "description": "A person enrolls with a family doctor at a primary-care center Residents of Lithuania file this with Ministry of Health."
+        },
+        {
+          "name": "E.sveikata referral",
+          "description": "A doctor issues a referral in the e-health system Residents of Lithuania file this with Ministry of Health."
+        }
+      ],
+      "commonIssues": [
+        "In Lithuania, which counter accepts Compulsory health insurance status when the applicant lives outside the main city",
+        "A Family doctor enrollment file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on E.sveikata referral after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Compulsory health insurance status packet, matching the civil identity record.",
+        "Scan Family doctor enrollment supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Compulsory health insurance status",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A resident checks whether compulsory health insurance contributions are in order Residents of Lithuania file this with Ministry of Health."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Compulsory health insurance status form must match the identity document Lithuania already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Compulsory health insurance status at Ministry of Health and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education-science-sports",
+      "name": "Ministry of Education, Science and Sports",
+      "icon": "GraduationCap",
+      "description": "Education, Science and Sports runs general education, vocational training, and higher-education policy.",
+      "services": [
+        {
+          "name": "School place",
+          "description": "Parents seek a place in a municipal school Residents of Lithuania file this with Ministry of Education, Science and Sports."
+        },
+        {
+          "name": "Matura certificate",
+          "description": "A graduate requests the matura certificate Residents of Lithuania file this with Ministry of Education, Science and Sports."
+        },
+        {
+          "name": "Student support query",
+          "description": "A student asks which state support applies to a study place Residents of Lithuania file this with Ministry of Education, Science and Sports."
+        }
+      ],
+      "commonIssues": [
+        "In Lithuania, which counter accepts School place when the applicant lives outside the main city",
+        "A Matura certificate file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Student support query after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the School place packet, matching the civil identity record.",
+        "Scan Matura certificate supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "School place",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Parents seek a place in a municipal school Residents of Lithuania file this with Ministry of Education, Science and Sports."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the School place form must match the identity document Lithuania already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge School place at Ministry of Education, Science and Sports and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "social-security-labour",
+      "name": "Ministry of Social Security and Labour",
+      "icon": "HandHeart",
+      "description": "Social Security and Labour sponsors Sodra, which pays pensions, sickness, and unemployment benefits.",
+      "services": [
+        {
+          "name": "Sodra pension claim",
+          "description": "An insured person claims an old-age pension from Sodra Residents of Lithuania file this with Ministry of Social Security and Labour."
+        },
+        {
+          "name": "Sickness benefit",
+          "description": "An employee claims a sickness benefit Residents of Lithuania file this with Ministry of Social Security and Labour."
+        },
+        {
+          "name": "Unemployment status",
+          "description": "A job seeker registers so an unemployment benefit can be considered Residents of Lithuania file this with Ministry of Social Security and Labour."
+        }
+      ],
+      "commonIssues": [
+        "In Lithuania, which counter accepts Sodra pension claim when the applicant lives outside the main city",
+        "A Sickness benefit file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Unemployment status after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Sodra pension claim packet, matching the civil identity record.",
+        "Scan Sickness benefit supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Sodra pension claim",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "An insured person claims an old-age pension from Sodra Residents of Lithuania file this with Ministry of Social Security and Labour."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Sodra pension claim form must match the identity document Lithuania already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Sodra pension claim at Ministry of Social Security and Labour and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "finance",
+      "name": "Ministry of Finance",
+      "icon": "Banknote",
+      "description": "The Ministry of Finance supervises the State Tax Inspectorate Residents of Lithuania use Ministry of Finance for this work.",
+      "services": [
+        {
+          "name": "VMI income declaration",
+          "description": "A resident files the annual income declaration with the State Tax Inspectorate Residents of Lithuania file this with Ministry of Finance."
+        },
+        {
+          "name": "VAT payer registration",
+          "description": "A business registers as a VAT payer Residents of Lithuania file this with Ministry of Finance."
+        },
+        {
+          "name": "Tax debt certificate",
+          "description": "A taxpayer requests a certificate of tax arrears Residents of Lithuania file this with Ministry of Finance."
+        }
+      ],
+      "commonIssues": [
+        "In Lithuania, which counter accepts VMI income declaration when the applicant lives outside the main city",
+        "A VAT payer registration file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Tax debt certificate after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the VMI income declaration packet, matching the civil identity record.",
+        "Scan VAT payer registration supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "VMI income declaration",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A resident files the annual income declaration with the State Tax Inspectorate Residents of Lithuania file this with Ministry of Finance."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the VMI income declaration form must match the identity document Lithuania already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge VMI income declaration at Ministry of Finance and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "interior",
+      "name": "Ministry of the Interior",
+      "icon": "Shield",
+      "description": "The Ministry of the Interior covers the Migration Department and the police Residents of Lithuania use Ministry of the Interior for this work.",
+      "services": [
+        {
+          "name": "Identity card",
+          "description": "Citizens apply for or replace the identity card Residents of Lithuania file this with Ministry of the Interior."
+        },
+        {
+          "name": "Passport",
+          "description": "Citizens apply for a passport Residents of Lithuania file this with Ministry of the Interior."
+        },
+        {
+          "name": "Temporary residence file",
+          "description": "A foreign resident files a temporary residence application Residents of Lithuania file this with Ministry of the Interior."
+        }
+      ],
+      "commonIssues": [
+        "In Lithuania, which counter accepts Identity card when the applicant lives outside the main city",
+        "A Passport file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Temporary residence file after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Identity card packet, matching the civil identity record.",
+        "Scan Passport supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Identity card",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Citizens apply for or replace the identity card Residents of Lithuania file this with Ministry of the Interior."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Identity card form must match the identity document Lithuania already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Identity card at Ministry of the Interior and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "transport-communications",
+      "name": "Ministry of Transport and Communications",
+      "icon": "Bus",
+      "description": "Transport and Communications supervises Regitra, which registers drivers and vehicles.",
+      "services": [
+        {
+          "name": "Regitra driving licence",
+          "description": "Drivers renew a licence at Regitra Residents of Lithuania file this with Ministry of Transport and Communications."
+        },
+        {
+          "name": "Vehicle registration at Regitra",
+          "description": "Owners register a vehicle or a change of keeper Residents of Lithuania file this with Ministry of Transport and Communications."
+        },
+        {
+          "name": "Technical inspection",
+          "description": "Owners book the periodic technical inspection Residents of Lithuania file this with Ministry of Transport and Communications."
+        }
+      ],
+      "commonIssues": [
+        "In Lithuania, which counter accepts Regitra driving licence when the applicant lives outside the main city",
+        "A Vehicle registration at Regitra file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Technical inspection after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Regitra driving licence packet, matching the civil identity record.",
+        "Scan Vehicle registration at Regitra supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Regitra driving licence",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Drivers renew a licence at Regitra Residents of Lithuania file this with Ministry of Transport and Communications."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Regitra driving licence form must match the identity document Lithuania already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Regitra driving licence at Ministry of Transport and Communications and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agriculture",
+      "name": "Ministry of Agriculture",
+      "icon": "Wheat",
+      "description": "The Ministry of Agriculture runs rural payments and food and veterinary control.",
+      "services": [
+        {
+          "name": "Direct payment application",
+          "description": "A farmer applies for a direct payment Residents of Lithuania file this with Ministry of Agriculture."
+        },
+        {
+          "name": "Farm register update",
+          "description": "A farm updates the register before a claim Residents of Lithuania file this with Ministry of Agriculture."
+        },
+        {
+          "name": "Veterinary certificate",
+          "description": "A keeper obtains a veterinary certificate Residents of Lithuania file this with Ministry of Agriculture."
+        }
+      ],
+      "commonIssues": [
+        "In Lithuania, which counter accepts Direct payment application when the applicant lives outside the main city",
+        "A Farm register update file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Veterinary certificate after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Direct payment application packet, matching the civil identity record.",
+        "Scan Farm register update supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Direct payment application",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A farmer applies for a direct payment Residents of Lithuania file this with Ministry of Agriculture."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Direct payment application form must match the identity document Lithuania already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Direct payment application at Ministry of Agriculture and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "energy",
+      "name": "Ministry of Energy",
+      "icon": "Zap",
+      "description": "The Ministry of Energy sets electricity and heating policy Residents of Lithuania use Ministry of Energy for this work.",
+      "services": [
+        {
+          "name": "Independent electricity supplier",
+          "description": "A household checks the rule for choosing an independent supplier Residents of Lithuania file this with Ministry of Energy."
+        },
+        {
+          "name": "Heating bill dispute",
+          "description": "A resident disputes a district-heating bill Residents of Lithuania file this with Ministry of Energy."
+        },
+        {
+          "name": "Prosumer connection",
+          "description": "A household asks about connecting a small solar installation Residents of Lithuania file this with Ministry of Energy."
+        }
+      ],
+      "commonIssues": [
+        "In Lithuania, which counter accepts Independent electricity supplier when the applicant lives outside the main city",
+        "A Heating bill dispute file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Prosumer connection after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Independent electricity supplier packet, matching the civil identity record.",
+        "Scan Heating bill dispute supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Independent electricity supplier",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A household checks the rule for choosing an independent supplier Residents of Lithuania file this with Ministry of Energy."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Independent electricity supplier form must match the identity document Lithuania already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Independent electricity supplier at Ministry of Energy and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
